@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: sleepy-shockley-66869faa9a-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: sleepy-shockley-66869faa9a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
